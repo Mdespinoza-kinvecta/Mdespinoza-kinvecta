@@ -40,7 +40,7 @@ I run **[Kinvecta](https://kinvecta.ai)**, an AI community and training company:
 
 ## Latest on YouTube
 
-<!-- YOUTUBE:START --><a href="https://www.youtube.com/shorts/SjHMfC5uubM"><img src="https://i.ytimg.com/vi/SjHMfC5uubM/mqdefault.jpg" width="32%" alt="A base model wrote about its graders #Shorts" title="A base model wrote about its graders #Shorts"></a><a href="https://www.youtube.com/watch?v=qAPc8KDTSNs"><img src="https://i.ytimg.com/vi/qAPc8KDTSNs/mqdefault.jpg" width="32%" alt="What Anthropic Found in a Model Before It Was an Assistant" title="What Anthropic Found in a Model Before It Was an Assistant"></a><a href="https://www.youtube.com/watch?v=eEh0VeqEbX4"><img src="https://i.ytimg.com/vi/eEh0VeqEbX4/mqdefault.jpg" width="32%" alt="The Loss Went Flat. Training Wasn&#39;t Finished | How Large Language Models Work, Ep. 11" title="The Loss Went Flat. Training Wasn&#39;t Finished | How Large Language Models Work, Ep. 11"></a><!-- YOUTUBE:END -->
+<!-- YOUTUBE:START --><a href="https://www.youtube.com/shorts/_ui6Nv3UsPU"><img src="https://i.ytimg.com/vi/_ui6Nv3UsPU/mqdefault.jpg" width="32%" alt="A Google AI coworker with its own email address #Shorts" title="A Google AI coworker with its own email address #Shorts"></a><a href="https://www.youtube.com/watch?v=QtGggTNv9TA"><img src="https://i.ytimg.com/vi/QtGggTNv9TA/mqdefault.jpg" width="32%" alt="Google&#39;s AI Coworker Gets Its Own Email Address" title="Google&#39;s AI Coworker Gets Its Own Email Address"></a><a href="https://www.youtube.com/shorts/pBH-ymomNUA"><img src="https://i.ytimg.com/vi/pBH-ymomNUA/mqdefault.jpg" width="32%" alt="One extra line made training 10x faster #Shorts" title="One extra line made training 10x faster #Shorts"></a><!-- YOUTUBE:END -->
 
 ## Recently shipped
 
