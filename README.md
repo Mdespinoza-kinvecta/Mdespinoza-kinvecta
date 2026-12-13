@@ -1,7 +1,7 @@
 <a href="https://kinvecta.ai">
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
-  <img src="assets/banner.svg" width="100%" alt="Mark Espinoza: AI engineer, founder of Kinvecta. San Antonio, TX.">
+  <source media="(prefers-color-scheme: light)" srcset="https://www.kinvecta.ai/github-profile/banner-light.svg">
+  <img src="https://www.kinvecta.ai/github-profile/banner.svg" width="100%" alt="Mark Espinoza: AI engineer, founder of Kinvecta. San Antonio, TX.">
 </picture>
 </a>
 
@@ -18,23 +18,23 @@ I'm an AI engineer in San Antonio, Texas. I build generative AI systems (agents,
 
 I run **[Kinvecta](https://kinvecta.ai)**, an AI community and training company: monthly AI nights in San Antonio, open courses in English and Spanish, and hands-on labs.
 
-<img src="assets/terminal.svg" width="100%" alt="Terminal: whoami says AI engineer, founder of Kinvecta, San Antonio TX. Right now: shipping How Large Language Models Work, hosting Kinvecta community nights, writing about agent skills, MCP and AI security.">
+<img src="https://www.kinvecta.ai/github-profile/terminal.svg" width="100%" alt="Terminal: whoami says AI engineer, founder of Kinvecta, San Antonio TX. Right now: shipping How Large Language Models Work, hosting Kinvecta community nights, writing about agent skills, MCP and AI security.">
 
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="assets/stats-light.svg">
-  <img src="assets/stats.svg" width="100%" alt="4 free open courses, 35 episodes on how LLMs work, 2 languages, 100% free and MIT-licensed">
+  <source media="(prefers-color-scheme: light)" srcset="https://www.kinvecta.ai/github-profile/stats-light.svg">
+  <img src="https://www.kinvecta.ai/github-profile/stats.svg" width="100%" alt="4 free open courses, 35 episodes on how LLMs work, 2 languages, 100% free and MIT-licensed">
 </picture>
 
 ## Free courses and tools
 
 <table>
   <tr>
-    <td width="50%"><a href="https://github.com/Kinvecta/how-llms-work"><picture>  <source media="(prefers-color-scheme: light)" srcset="assets/card-how-llms-work-light.svg">  <img src="assets/card-how-llms-work.svg" width="100%" alt="How LLMs Work"></picture></a></td>
-    <td width="50%"><a href="https://github.com/Kinvecta/ai-training"><picture>  <source media="(prefers-color-scheme: light)" srcset="assets/card-ai-training-light.svg">  <img src="assets/card-ai-training.svg" width="100%" alt="AI Training"></picture></a></td>
+    <td width="50%"><a href="https://github.com/Kinvecta/how-llms-work"><picture>  <source media="(prefers-color-scheme: light)" srcset="https://www.kinvecta.ai/github-profile/card-how-llms-work-light.svg">  <img src="https://www.kinvecta.ai/github-profile/card-how-llms-work.svg" width="100%" alt="How LLMs Work"></picture></a></td>
+    <td width="50%"><a href="https://github.com/Kinvecta/ai-training"><picture>  <source media="(prefers-color-scheme: light)" srcset="https://www.kinvecta.ai/github-profile/card-ai-training-light.svg">  <img src="https://www.kinvecta.ai/github-profile/card-ai-training.svg" width="100%" alt="AI Training"></picture></a></td>
   </tr>
   <tr>
-    <td width="50%"><a href="https://github.com/Kinvecta/the-memory-layer"><picture>  <source media="(prefers-color-scheme: light)" srcset="assets/card-the-memory-layer-light.svg">  <img src="assets/card-the-memory-layer.svg" width="100%" alt="The Memory Layer"></picture></a></td>
-    <td width="50%"><a href="https://github.com/Kinvecta/agent-skills"><picture>  <source media="(prefers-color-scheme: light)" srcset="assets/card-agent-skills-light.svg">  <img src="assets/card-agent-skills.svg" width="100%" alt="Agent Skills"></picture></a></td>
+    <td width="50%"><a href="https://github.com/Kinvecta/the-memory-layer"><picture>  <source media="(prefers-color-scheme: light)" srcset="https://www.kinvecta.ai/github-profile/card-the-memory-layer-light.svg">  <img src="https://www.kinvecta.ai/github-profile/card-the-memory-layer.svg" width="100%" alt="The Memory Layer"></picture></a></td>
+    <td width="50%"><a href="https://github.com/Kinvecta/agent-skills"><picture>  <source media="(prefers-color-scheme: light)" srcset="https://www.kinvecta.ai/github-profile/card-agent-skills-light.svg">  <img src="https://www.kinvecta.ai/github-profile/card-agent-skills.svg" width="100%" alt="Agent Skills"></picture></a></td>
   </tr>
 </table>
 
@@ -54,8 +54,8 @@ I run **[Kinvecta](https://kinvecta.ai)**, an AI community and training company:
 <sub>Both lists refresh on their own every few hours.</sub>
 
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="assets/route-light.svg">
-  <img src="assets/route.svg" width="100%" alt="Career route: chemistry, military medical research, clinical trials, biotech lab systems, staff ML engineer, GenAI product for government and defense teams, now AI engineer and founder of Kinvecta">
+  <source media="(prefers-color-scheme: light)" srcset="https://www.kinvecta.ai/github-profile/route-light.svg">
+  <img src="https://www.kinvecta.ai/github-profile/route.svg" width="100%" alt="Career route: chemistry, military medical research, clinical trials, biotech lab systems, staff ML engineer, GenAI product for government and defense teams, now AI engineer and founder of Kinvecta">
 </picture>
 
 ## Toolbox
@@ -77,7 +77,7 @@ I run **[Kinvecta](https://kinvecta.ai)**, an AI community and training company:
 
 <a href="https://kinvecta.ai">
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="assets/footer-light.svg">
-  <img src="assets/footer.svg" width="100%" alt="Find your direction in AI. kinvecta.ai">
+  <source media="(prefers-color-scheme: light)" srcset="https://www.kinvecta.ai/github-profile/footer-light.svg">
+  <img src="https://www.kinvecta.ai/github-profile/footer.svg" width="100%" alt="Find your direction in AI. kinvecta.ai">
 </picture>
 </a>
