@@ -45,7 +45,8 @@ I run **[Kinvecta](https://kinvecta.ai)**, an AI community and training company:
 ## Recently shipped
 
 <!-- ACTIVITY:START -->
-- **[how-llms-work](https://github.com/Kinvecta/how-llms-work)** · [Content upgrade: fixes, worksheets, notebooks, references, captions, launch pol…](https://github.com/Kinvecta/how-llms-work/commit/00c56a72c2b7ab984050b8e9ab35163968def3cf) <sub>· Dec 12, 2026</sub>
+- **[how-llms-work](https://github.com/Kinvecta/how-llms-work)** · [Episodes 7-13: final cross-check fixes](https://github.com/Kinvecta/how-llms-work/commit/15f41b8d39e081bb13c0b80c106b732e171d4243) <sub>· Dec 13, 2026</sub>
+- **[.github](https://github.com/Kinvecta/.github)** · [Load org profile images from kinvecta.ai so they show on mobile](https://github.com/Kinvecta/.github/commit/6bfdf6ee0765dd6324e1c30d6d6dec3d9e8b7b05) <sub>· Dec 13, 2026</sub>
 - **[ai-training](https://github.com/Kinvecta/ai-training)** · [Bump @modelcontextprotocol/node](https://github.com/Kinvecta/ai-training/commit/74d2c7dc79b24a7a1cc795021a4c114044947889) <sub>· Nov 4, 2026</sub>
 - **[agent-skills](https://github.com/Kinvecta/agent-skills)** · [README: link part 3, We Tested Our Own AI Skills 1,044 Times (youtu.be/AECWUxSO…](https://github.com/Kinvecta/agent-skills/commit/219ada5bcb6ba63249c4aa87a244d1d24417590e) <sub>· Oct 26, 2026</sub>
 - **[the-memory-layer](https://github.com/Kinvecta/the-memory-layer)** · [es/README: Spanish banner, recall ladder and animations](https://github.com/Kinvecta/the-memory-layer/commit/2b14898520afc5ecf13dccdb99c4cb75fc471100) <sub>· Oct 23, 2026</sub>
