@@ -1,16 +1,86 @@
-## Hi there 👋
+<a href="https://kinvecta.ai">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
+  <img src="assets/banner.svg" width="100%" alt="Mark Espinoza: AI engineer, founder of Kinvecta. San Antonio, TX.">
+</picture>
+</a>
 
-<!--
-**Mdespinoza-kinvecta/Mdespinoza-kinvecta** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <a href="https://kinvecta.ai"><img src="https://img.shields.io/badge/kinvecta.ai-Community-0A1A2F?style=for-the-badge&logo=googlechrome&logoColor=FFC400&labelColor=0A1A2F" alt="kinvecta.ai"></a>
+  <a href="https://www.youtube.com/@kinvecta"><img src="https://img.shields.io/badge/YouTube-@kinvecta-0A1A2F?style=for-the-badge&logo=youtube&logoColor=FFC400&labelColor=0A1A2F" alt="YouTube"></a>
+  <a href="https://x.com/Kinvecta"><img src="https://img.shields.io/badge/X-@Kinvecta-0A1A2F?style=for-the-badge&logo=x&logoColor=FFC400&labelColor=0A1A2F" alt="X"></a>
+  <a href="https://github.com/Kinvecta"><img src="https://img.shields.io/badge/GitHub-Kinvecta-0A1A2F?style=for-the-badge&logo=github&logoColor=FFC400&labelColor=0A1A2F" alt="Kinvecta on GitHub"></a>
+</p>
 
-Here are some ideas to get you started:
+## Hi, I'm Mark
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm an AI engineer in San Antonio, Texas. I build generative AI systems (agents, MCP servers, retrieval and memory layers) and turn what I learn into free, open courses.
+
+I run **[Kinvecta](https://kinvecta.ai)**, an AI community and training company: monthly AI nights in San Antonio, open courses in English and Spanish, and hands-on labs.
+
+**Right now**
+
+- Shipping new episodes of *How Large Language Models Work*
+- Hosting Kinvecta community nights in San Antonio ([see upcoming dates](https://kinvecta.ai))
+- Building and writing about agent skills, MCP and AI security
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/stats-light.svg">
+  <img src="assets/stats.svg" width="100%" alt="4 free open courses, 35 episodes on how LLMs work, 2 languages, 100% free and MIT-licensed">
+</picture>
+
+## Free courses and tools
+
+<table>
+  <tr>
+    <td width="50%"><a href="https://github.com/Kinvecta/how-llms-work"><picture>  <source media="(prefers-color-scheme: light)" srcset="assets/card-how-llms-work-light.svg">  <img src="assets/card-how-llms-work.svg" width="100%" alt="How LLMs Work"></picture></a></td>
+    <td width="50%"><a href="https://github.com/Kinvecta/ai-training"><picture>  <source media="(prefers-color-scheme: light)" srcset="assets/card-ai-training-light.svg">  <img src="assets/card-ai-training.svg" width="100%" alt="AI Training"></picture></a></td>
+  </tr>
+  <tr>
+    <td width="50%"><a href="https://github.com/Kinvecta/the-memory-layer"><picture>  <source media="(prefers-color-scheme: light)" srcset="assets/card-the-memory-layer-light.svg">  <img src="assets/card-the-memory-layer.svg" width="100%" alt="The Memory Layer"></picture></a></td>
+    <td width="50%"><a href="https://github.com/Kinvecta/agent-skills"><picture>  <source media="(prefers-color-scheme: light)" srcset="assets/card-agent-skills-light.svg">  <img src="assets/card-agent-skills.svg" width="100%" alt="Agent Skills"></picture></a></td>
+  </tr>
+</table>
+
+## Latest on YouTube
+
+<!-- YOUTUBE:START -->
+<a href="https://www.youtube.com/@kinvecta">Watch the explainers on YouTube</a>
+<!-- YOUTUBE:END -->
+
+## Recently shipped
+
+<!-- ACTIVITY:START -->
+- See what's new across [Kinvecta's open repos](https://github.com/Kinvecta)
+<!-- ACTIVITY:END -->
+
+<sub>Both lists refresh on their own every few hours.</sub>
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/route-light.svg">
+  <img src="assets/route.svg" width="100%" alt="Career route: chemistry, military medical research, clinical trials, biotech lab systems, staff ML engineer, GenAI product for government and defense teams, now AI engineer and founder of Kinvecta">
+</picture>
+
+## Toolbox
+
+<p>
+  <img src="https://img.shields.io/badge/Python-0A1A2F?style=flat-square&logo=python&logoColor=FFC400" alt="Python">
+  <img src="https://img.shields.io/badge/Jupyter-0A1A2F?style=flat-square&logo=jupyter&logoColor=FFC400" alt="Jupyter">
+  <img src="https://img.shields.io/badge/Rust-0A1A2F?style=flat-square&logo=rust&logoColor=FFC400" alt="Rust">
+  <img src="https://img.shields.io/badge/Astro-0A1A2F?style=flat-square&logo=astro&logoColor=FFC400" alt="Astro">
+  <img src="https://img.shields.io/badge/Cloudflare-0A1A2F?style=flat-square&logo=cloudflare&logoColor=FFC400" alt="Cloudflare">
+  <img src="https://img.shields.io/badge/Claude-0A1A2F?style=flat-square&logo=claude&logoColor=FFC400" alt="Claude">
+  <img src="https://img.shields.io/badge/MCP-0A1A2F?style=flat-square&logo=modelcontextprotocol&logoColor=FFC400" alt="MCP">
+  <img src="https://img.shields.io/badge/Ollama-0A1A2F?style=flat-square&logo=ollama&logoColor=FFC400" alt="Ollama">
+  <img src="https://img.shields.io/badge/Obsidian-0A1A2F?style=flat-square&logo=obsidian&logoColor=FFC400" alt="Obsidian">
+  <img src="https://img.shields.io/badge/Security%2B-0A1A2F?style=flat-square&logo=comptia&logoColor=FFC400" alt="Security+">
+</p>
+
+<br>
+
+<a href="https://kinvecta.ai">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/footer-light.svg">
+  <img src="assets/footer.svg" width="100%" alt="Find your direction in AI. kinvecta.ai">
+</picture>
+</a>
