@@ -23,5 +23,5 @@ jobs:
           feed_list: "https://www.youtube.com/feeds/videos.xml?channel_id=UCq6KKSEOHweeYkd2HSSsSsw"
           custom_tags: "videoId/yt:videoId/"
           max_post_count: 3
-          template: '<a href="$url"><img src="https://i.ytimg.com/vi/$videoId/hqdefault.jpg" width="32%" alt="$title" title="$title"></a> '
+          template: '<a href="$url"><img src="https://i.ytimg.com/vi/$videoId/mqdefault.jpg" width="32%" alt="$title" title="$title"></a> '
           commit_message: "Refresh latest videos"
