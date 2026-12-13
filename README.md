@@ -51,7 +51,10 @@ I run **[Kinvecta](https://kinvecta.ai)**, an AI community and training company:
 ## Recently shipped
 
 <!-- ACTIVITY:START -->
-- See what's new across [Kinvecta's open repos](https://github.com/Kinvecta)
+- **[how-llms-work](https://github.com/Kinvecta/how-llms-work)** · [Content upgrade: fixes, worksheets, notebooks, references, captions, launch pol…](https://github.com/Kinvecta/how-llms-work/commit/00c56a72c2b7ab984050b8e9ab35163968def3cf) <sub>· Dec 12, 2026</sub>
+- **[ai-training](https://github.com/Kinvecta/ai-training)** · [Bump @modelcontextprotocol/node](https://github.com/Kinvecta/ai-training/commit/74d2c7dc79b24a7a1cc795021a4c114044947889) <sub>· Nov 4, 2026</sub>
+- **[agent-skills](https://github.com/Kinvecta/agent-skills)** · [README: link part 3, We Tested Our Own AI Skills 1,044 Times (youtu.be/AECWUxSO…](https://github.com/Kinvecta/agent-skills/commit/219ada5bcb6ba63249c4aa87a244d1d24417590e) <sub>· Oct 26, 2026</sub>
+- **[the-memory-layer](https://github.com/Kinvecta/the-memory-layer)** · [es/README: Spanish banner, recall ladder and animations](https://github.com/Kinvecta/the-memory-layer/commit/2b14898520afc5ecf13dccdb99c4cb75fc471100) <sub>· Oct 23, 2026</sub>
 <!-- ACTIVITY:END -->
 
 <sub>Both lists refresh on their own every few hours.</sub>
