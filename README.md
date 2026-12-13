@@ -18,11 +18,7 @@ I'm an AI engineer in San Antonio, Texas. I build generative AI systems (agents,
 
 I run **[Kinvecta](https://kinvecta.ai)**, an AI community and training company: monthly AI nights in San Antonio, open courses in English and Spanish, and hands-on labs.
 
-**Right now**
-
-- Shipping new episodes of *How Large Language Models Work*
-- Hosting Kinvecta community nights in San Antonio ([see upcoming dates](https://kinvecta.ai))
-- Building and writing about agent skills, MCP and AI security
+<img src="assets/terminal.svg" width="100%" alt="Terminal: whoami says AI engineer, founder of Kinvecta, San Antonio TX. Right now: shipping How Large Language Models Work, hosting Kinvecta community nights, writing about agent skills, MCP and AI security.">
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="assets/stats-light.svg">
