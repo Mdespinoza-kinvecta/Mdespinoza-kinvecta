@@ -40,7 +40,7 @@ I run **[Kinvecta](https://kinvecta.ai)**, an AI community and training company:
 
 ## Latest on YouTube
 
-<!-- YOUTUBE:START --><a href="https://www.youtube.com/shorts/_ui6Nv3UsPU"><img src="https://i.ytimg.com/vi/_ui6Nv3UsPU/mqdefault.jpg" width="32%" alt="A Google AI coworker with its own email address #Shorts" title="A Google AI coworker with its own email address #Shorts"></a><a href="https://www.youtube.com/watch?v=QtGggTNv9TA"><img src="https://i.ytimg.com/vi/QtGggTNv9TA/mqdefault.jpg" width="32%" alt="Google&#39;s AI Coworker Gets Its Own Email Address" title="Google&#39;s AI Coworker Gets Its Own Email Address"></a><a href="https://www.youtube.com/shorts/pBH-ymomNUA"><img src="https://i.ytimg.com/vi/pBH-ymomNUA/mqdefault.jpg" width="32%" alt="One extra line made training 10x faster #Shorts" title="One extra line made training 10x faster #Shorts"></a><!-- YOUTUBE:END -->
+<!-- YOUTUBE:START --><a href="https://www.youtube.com/shorts/BDRfrqJJTQI"><img src="https://i.ytimg.com/vi/BDRfrqJJTQI/mqdefault.jpg" width="32%" alt="A computer checked it, but not the paper&#39;s proof #Shorts" title="A computer checked it, but not the paper&#39;s proof #Shorts"></a><a href="https://www.youtube.com/watch?v=T8xhdvk4S9o"><img src="https://i.ytimg.com/vi/T8xhdvk4S9o/mqdefault.jpg" width="32%" alt="OpenAI Says It Disproved the 4D Poincare Conjecture: What Is Checked" title="OpenAI Says It Disproved the 4D Poincare Conjecture: What Is Checked"></a><a href="https://www.youtube.com/shorts/31u9k0hCwSY"><img src="https://i.ytimg.com/vi/31u9k0hCwSY/mqdefault.jpg" width="32%" alt="A perfect training score that was still wrong #Shorts" title="A perfect training score that was still wrong #Shorts"></a><!-- YOUTUBE:END -->
 
 ## Recently shipped
 
