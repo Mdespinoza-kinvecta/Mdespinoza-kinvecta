@@ -40,7 +40,7 @@ I run **[Kinvecta](https://kinvecta.ai)**, an AI community and training company:
 
 ## Latest on YouTube
 
-<!-- YOUTUBE:START --><a href="https://www.youtube.com/shorts/BDRfrqJJTQI"><img src="https://i.ytimg.com/vi/BDRfrqJJTQI/mqdefault.jpg" width="32%" alt="A computer checked it, but not the paper&#39;s proof #Shorts" title="A computer checked it, but not the paper&#39;s proof #Shorts"></a><a href="https://www.youtube.com/watch?v=T8xhdvk4S9o"><img src="https://i.ytimg.com/vi/T8xhdvk4S9o/mqdefault.jpg" width="32%" alt="OpenAI Says It Disproved the 4D Poincare Conjecture: What Is Checked" title="OpenAI Says It Disproved the 4D Poincare Conjecture: What Is Checked"></a><a href="https://www.youtube.com/shorts/31u9k0hCwSY"><img src="https://i.ytimg.com/vi/31u9k0hCwSY/mqdefault.jpg" width="32%" alt="A perfect training score that was still wrong #Shorts" title="A perfect training score that was still wrong #Shorts"></a><!-- YOUTUBE:END -->
+<!-- YOUTUBE:START --><a href="https://www.youtube.com/shorts/qutuK-bmVdk"><img src="https://i.ytimg.com/vi/qutuK-bmVdk/mqdefault.jpg" width="32%" alt="AI test: 24% in 2025, 91% in 2026 #Shorts" title="AI test: 24% in 2025, 91% in 2026 #Shorts"></a><a href="https://www.youtube.com/watch?v=7tET3OuuWwY"><img src="https://i.ytimg.com/vi/7tET3OuuWwY/mqdefault.jpg" width="32%" alt="A Test Built to Stump AI Went From 24% to 91% in a Year" title="A Test Built to Stump AI Went From 24% to 91% in a Year"></a><a href="https://www.youtube.com/shorts/BDRfrqJJTQI"><img src="https://i.ytimg.com/vi/BDRfrqJJTQI/mqdefault.jpg" width="32%" alt="A computer checked it, but not the paper&#39;s proof #Shorts" title="A computer checked it, but not the paper&#39;s proof #Shorts"></a><!-- YOUTUBE:END -->
 
 ## Recently shipped
 
