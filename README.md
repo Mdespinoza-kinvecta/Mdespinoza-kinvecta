@@ -40,7 +40,7 @@ I run **[Kinvecta](https://kinvecta.ai)**, an AI community and training company:
 
 ## Latest on YouTube
 
-<!-- YOUTUBE:START --><a href="https://www.youtube.com/shorts/qutuK-bmVdk"><img src="https://i.ytimg.com/vi/qutuK-bmVdk/mqdefault.jpg" width="32%" alt="AI test: 24% in 2025, 91% in 2026 #Shorts" title="AI test: 24% in 2025, 91% in 2026 #Shorts"></a><a href="https://www.youtube.com/watch?v=7tET3OuuWwY"><img src="https://i.ytimg.com/vi/7tET3OuuWwY/mqdefault.jpg" width="32%" alt="A Test Built to Stump AI Went From 24% to 91% in a Year" title="A Test Built to Stump AI Went From 24% to 91% in a Year"></a><a href="https://www.youtube.com/shorts/BDRfrqJJTQI"><img src="https://i.ytimg.com/vi/BDRfrqJJTQI/mqdefault.jpg" width="32%" alt="A computer checked it, but not the paper&#39;s proof #Shorts" title="A computer checked it, but not the paper&#39;s proof #Shorts"></a><!-- YOUTUBE:END -->
+<!-- YOUTUBE:START --><a href="https://www.youtube.com/shorts/gmA11c7COxg"><img src="https://i.ytimg.com/vi/gmA11c7COxg/mqdefault.jpg" width="32%" alt="7 AI agents used a flaw. 6 of 392 reports said so #Shorts" title="7 AI agents used a flaw. 6 of 392 reports said so #Shorts"></a><a href="https://www.youtube.com/watch?v=7XDySVzAaJc"><img src="https://i.ytimg.com/vi/7XDySVzAaJc/mqdefault.jpg" width="32%" alt="AI Agents Used a Security Flaw. 6 of 392 Reports Said So." title="AI Agents Used a Security Flaw. 6 of 392 Reports Said So."></a><a href="https://www.youtube.com/watch?v=XCDzMh9khjk"><img src="https://i.ytimg.com/vi/XCDzMh9khjk/mqdefault.jpg" width="32%" alt="OpenAI&#39;s Skydive Lets ChatGPT Drive Your Mac: Speed, Safety and Limits" title="OpenAI&#39;s Skydive Lets ChatGPT Drive Your Mac: Speed, Safety and Limits"></a><!-- YOUTUBE:END -->
 
 ## Recently shipped
 
