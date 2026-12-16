@@ -45,8 +45,8 @@ I run **[Kinvecta](https://kinvecta.ai)**, an AI community and training company:
 ## Recently shipped
 
 <!-- ACTIVITY:START -->
-- **[ai-training](https://github.com/Kinvecta/ai-training)** · [Index 34 activities, preserve learner position and stabilize playback on small…](https://github.com/Kinvecta/ai-training/commit/3c51f2ffc458a6fc78ee10f92ddc0ba2e385f37a) <sub>· Dec 15, 2026</sub>
-- **[.github](https://github.com/Kinvecta/.github)** · [Refresh latest videos and recently shipped](https://github.com/Kinvecta/.github/commit/d9f2a8016f0754dec4ce509b7673f65727d91d98) <sub>· Dec 14, 2026</sub>
+- **[ai-training](https://github.com/Kinvecta/ai-training)** · [Keep Spanish text readable in Python confirmations and align starter and Docker…](https://github.com/Kinvecta/ai-training/commit/47a01bb28628719fed6a4df317fe2db611151e80) <sub>· Dec 16, 2026</sub>
+- **[.github](https://github.com/Kinvecta/.github)** · [Refresh latest videos and recently shipped](https://github.com/Kinvecta/.github/commit/5d25fe0d32183cabc1e8aaa5a57a9c3238b1b664) <sub>· Dec 16, 2026</sub>
 - **[how-llms-work](https://github.com/Kinvecta/how-llms-work)** · [Spanish edition: glossary 1-13, docs pages and the interactive hub](https://github.com/Kinvecta/how-llms-work/commit/aa0b55cddb89d133296a35b132db21221b880944) <sub>· Dec 14, 2026</sub>
 - **[agent-skills](https://github.com/Kinvecta/agent-skills)** · [README: link part 3, We Tested Our Own AI Skills 1,044 Times (youtu.be/AECWUxSO…](https://github.com/Kinvecta/agent-skills/commit/219ada5bcb6ba63249c4aa87a244d1d24417590e) <sub>· Oct 26, 2026</sub>
 - **[the-memory-layer](https://github.com/Kinvecta/the-memory-layer)** · [es/README: Spanish banner, recall ladder and animations](https://github.com/Kinvecta/the-memory-layer/commit/2b14898520afc5ecf13dccdb99c4cb75fc471100) <sub>· Oct 23, 2026</sub>
