@@ -40,7 +40,7 @@ I run **[Kinvecta](https://kinvecta.ai)**, an AI community and training company:
 
 ## Latest on YouTube
 
-<!-- YOUTUBE:START --><a href="https://www.youtube.com/shorts/OXXJnF7GOKY"><img src="https://i.ytimg.com/vi/OXXJnF7GOKY/mqdefault.jpg" width="32%" alt="The New York Times Sues xAI Over Grok #Shorts" title="The New York Times Sues xAI Over Grok #Shorts"></a><a href="https://www.youtube.com/shorts/gmA11c7COxg"><img src="https://i.ytimg.com/vi/gmA11c7COxg/mqdefault.jpg" width="32%" alt="7 AI agents used a flaw. 6 of 392 reports said so #Shorts" title="7 AI agents used a flaw. 6 of 392 reports said so #Shorts"></a><a href="https://www.youtube.com/watch?v=7XDySVzAaJc"><img src="https://i.ytimg.com/vi/7XDySVzAaJc/mqdefault.jpg" width="32%" alt="AI Agents Used a Security Flaw. 6 of 392 Reports Said So." title="AI Agents Used a Security Flaw. 6 of 392 Reports Said So."></a><!-- YOUTUBE:END -->
+<!-- YOUTUBE:START --><a href="https://www.youtube.com/shorts/vtH0VIRVYNk"><img src="https://i.ytimg.com/vi/vtH0VIRVYNk/mqdefault.jpg" width="32%" alt="A ChatGPT dot&#39;s email can&#39;t email strangers #Shorts" title="A ChatGPT dot&#39;s email can&#39;t email strangers #Shorts"></a><a href="https://www.youtube.com/watch?v=amlkwGLQ0Ms"><img src="https://i.ytimg.com/vi/amlkwGLQ0Ms/mqdefault.jpg" width="32%" alt="ChatGPT Dots at $20: What a Dot Can Do, and What It Can&#39;t" title="ChatGPT Dots at $20: What a Dot Can Do, and What It Can&#39;t"></a><a href="https://www.youtube.com/watch?v=i0Dck0HhTJY"><img src="https://i.ytimg.com/vi/i0Dck0HhTJY/mqdefault.jpg" width="32%" alt="Anthropic Says Claude Helped Build a Fake Recruiting Machine" title="Anthropic Says Claude Helped Build a Fake Recruiting Machine"></a><!-- YOUTUBE:END -->
 
 ## Recently shipped
 
