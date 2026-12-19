@@ -40,7 +40,7 @@ I run **[Kinvecta](https://kinvecta.ai)**, an AI community and training company:
 
 ## Latest on YouTube
 
-<!-- YOUTUBE:START --><a href="https://www.youtube.com/shorts/3NQAK--lYwo"><img src="https://i.ytimg.com/vi/3NQAK--lYwo/mqdefault.jpg" width="32%" alt="The biggest AI model you can download: 1.56 TB #Shorts" title="The biggest AI model you can download: 1.56 TB #Shorts"></a><a href="https://www.youtube.com/watch?v=cAPDhJx8OfM"><img src="https://i.ytimg.com/vi/cAPDhJx8OfM/mqdefault.jpg" width="32%" alt="2.8T Parameters: Which Open AI Models Can You Download?" title="2.8T Parameters: Which Open AI Models Can You Download?"></a><a href="https://www.youtube.com/watch?v=EMgjPdsH3NU"><img src="https://i.ytimg.com/vi/EMgjPdsH3NU/mqdefault.jpg" width="32%" alt="Gemini Agent and Workspace Minis: What Google Changed in December" title="Gemini Agent and Workspace Minis: What Google Changed in December"></a><!-- YOUTUBE:END -->
+<!-- YOUTUBE:START --><a href="https://www.youtube.com/shorts/Hh2ZUJ1Cg18"><img src="https://i.ytimg.com/vi/Hh2ZUJ1Cg18/mqdefault.jpg" width="32%" alt="Who Controls a Google Team Mini’s Access? #Shorts" title="Who Controls a Google Team Mini’s Access? #Shorts"></a><a href="https://www.youtube.com/shorts/3NQAK--lYwo"><img src="https://i.ytimg.com/vi/3NQAK--lYwo/mqdefault.jpg" width="32%" alt="The biggest AI model you can download: 1.56 TB #Shorts" title="The biggest AI model you can download: 1.56 TB #Shorts"></a><a href="https://www.youtube.com/watch?v=cAPDhJx8OfM"><img src="https://i.ytimg.com/vi/cAPDhJx8OfM/mqdefault.jpg" width="32%" alt="2.8T Parameters: Which Open AI Models Can You Download?" title="2.8T Parameters: Which Open AI Models Can You Download?"></a><!-- YOUTUBE:END -->
 
 ## Recently shipped
 
