@@ -45,7 +45,7 @@ I run **[Kinvecta](https://kinvecta.ai)**, an AI community and training company:
 ## Recently shipped
 
 <!-- ACTIVITY:START -->
-- **[.github](https://github.com/Kinvecta/.github)** · [Refresh latest videos and recently shipped](https://github.com/Kinvecta/.github/commit/254f4521bb22fe10e6b780888f3a0f0cc441eabd) <sub>· Dec 31, 2026</sub>
+- **[.github](https://github.com/Kinvecta/.github)** · [Refresh latest videos and recently shipped](https://github.com/Kinvecta/.github/commit/9c497470d4813c8f742202e44c960afae614390d) <sub>· Dec 31, 2026</sub>
 - **[the-memory-layer](https://github.com/Kinvecta/the-memory-layer)** · [build(deps): bump the codeql group with 2 updates](https://github.com/Kinvecta/the-memory-layer/commit/c92b1f4ffc25335916e47624fa2f530cf4e8dcf7) <sub>· Dec 20, 2026</sub>
 - **[agent-skills](https://github.com/Kinvecta/agent-skills)** · [Bump the codeql group with 2 updates](https://github.com/Kinvecta/agent-skills/commit/c4b1862fb9f38dcde935cef5660a3f31c637446e) <sub>· Dec 20, 2026</sub>
 - **[ai-training](https://github.com/Kinvecta/ai-training)** · [Keep Spanish text readable in Python confirmations and align starter and Docker…](https://github.com/Kinvecta/ai-training/commit/47a01bb28628719fed6a4df317fe2db611151e80) <sub>· Dec 16, 2026</sub>
